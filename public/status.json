@@ -1,6 +1,6 @@
 {
   "iptv_org_collection": {
-    "generated_at_utc": "2026-12-09T11:18:34.220392+00:00",
+    "generated_at_utc": "2026-12-10T02:59:30.210320+00:00",
     "sites": [
       {
         "site": "t",
@@ -70,10 +70,10 @@
     ],
     "proxy_enabled": false
   },
-  "generated_at_utc": "2026-12-09T11:18:34.336696+00:00",
+  "generated_at_utc": "2026-12-10T02:59:30.304753+00:00",
   "total_target_ids": 125,
   "target_ids_with_programmes": 107,
-  "programme_count": 16394,
+  "programme_count": 15349,
   "sources": [
     {
       "source": "tvplus",
@@ -101,7 +101,7 @@
       "channels": 107,
       "programmed_channels": 80,
       "matched_targets": 60,
-      "valid_programmes": 20368
+      "valid_programmes": 19919
     },
     {
       "source": "open-epg-turkey",
@@ -114,7 +114,7 @@
       "channels": 178,
       "programmed_channels": 140,
       "matched_targets": 54,
-      "valid_programmes": 15223
+      "valid_programmes": 15211
     },
     {
       "source": "epgshare-tr3",
@@ -122,28 +122,28 @@
       "channels": 287,
       "programmed_channels": 280,
       "matched_targets": 100,
-      "valid_programmes": 34323
+      "valid_programmes": 33930
     }
   ],
   "coverage": {
     "TRT1.tr": {
-      "programmes": 80,
-      "next_24h": 14,
-      "next_48h": 28,
+      "programmes": 71,
+      "next_24h": 13,
+      "next_48h": 26,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TRT1.HD.tr": {
-      "programmes": 80,
-      "next_24h": 14,
-      "next_48h": 28,
+      "programmes": 71,
+      "next_24h": 13,
+      "next_48h": 26,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "STAR.TV.HD.tr": {
-      "programmes": 70,
+      "programmes": 64,
       "next_24h": 12,
       "next_48h": 23,
       "sources": [
@@ -151,39 +151,39 @@
       ]
     },
     "ATV.HD.tr": {
-      "programmes": 67,
+      "programmes": 60,
       "next_24h": 11,
-      "next_48h": 22,
+      "next_48h": 23,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "SHOW.TV.HD.tr": {
-      "programmes": 59,
-      "next_24h": 11,
-      "next_48h": 22,
+      "programmes": 52,
+      "next_24h": 12,
+      "next_48h": 23,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "KANAL.D.HD.tr": {
-      "programmes": 54,
-      "next_24h": 11,
-      "next_48h": 22,
+      "programmes": 48,
+      "next_24h": 12,
+      "next_48h": 21,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "NOW.tr": {
-      "programmes": 76,
-      "next_24h": 13,
-      "next_48h": 26,
+      "programmes": 69,
+      "next_24h": 14,
+      "next_48h": 27,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TV8.HD.tr": {
-      "programmes": 72,
+      "programmes": 66,
       "next_24h": 13,
       "next_48h": 25,
       "sources": [
@@ -191,7 +191,7 @@
       ]
     },
     "TV8,5.HD.tr": {
-      "programmes": 39,
+      "programmes": 31,
       "next_24h": 14,
       "next_48h": 27,
       "sources": [
@@ -199,15 +199,15 @@
       ]
     },
     "KANAL.7.HD.tr": {
-      "programmes": 90,
-      "next_24h": 13,
+      "programmes": 82,
+      "next_24h": 16,
       "next_48h": 28,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "beIN.SPORTS.HABER.tr": {
-      "programmes": 68,
+      "programmes": 53,
       "next_24h": 19,
       "next_48h": 37,
       "sources": [
@@ -215,23 +215,23 @@
       ]
     },
     "Beinsports.tr": {
-      "programmes": 62,
-      "next_24h": 20,
-      "next_48h": 38,
+      "programmes": 44,
+      "next_24h": 19,
+      "next_48h": 33,
       "sources": [
         "epgshare-tr1"
       ]
     },
     "Beinsports.2.tr": {
-      "programmes": 44,
+      "programmes": 36,
       "next_24h": 11,
-      "next_48h": 22,
+      "next_48h": 24,
       "sources": [
         "epgshare-tr1"
       ]
     },
     "Beinsports.3.tr": {
-      "programmes": 62,
+      "programmes": 53,
       "next_24h": 12,
       "next_48h": 23,
       "sources": [
@@ -239,9 +239,9 @@
       ]
     },
     "Beinsports.4.tr": {
-      "programmes": 50,
+      "programmes": 41,
       "next_24h": 13,
-      "next_48h": 25,
+      "next_48h": 23,
       "sources": [
         "iptv-epg-tr"
       ]
@@ -259,47 +259,47 @@
       "sources": []
     },
     "S.SPORT.tr": {
-      "programmes": 1,
-      "next_24h": 1,
-      "next_48h": 1,
+      "programmes": 57,
+      "next_24h": 18,
+      "next_48h": 36,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "S.SPORT.2.tr": {
-      "programmes": 29,
-      "next_24h": 18,
-      "next_48h": 26,
+      "programmes": 55,
+      "next_24h": 19,
+      "next_48h": 37,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "Bi.Kanal.tr": {
-      "programmes": 48,
-      "next_24h": 19,
+      "programmes": 52,
+      "next_24h": 17,
       "next_48h": 35,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "TİVİBU.SPOR.tr": {
-      "programmes": 57,
+      "programmes": 42,
       "next_24h": 23,
-      "next_48h": 45,
+      "next_48h": 38,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "TİVİBU.SPOR.1.tr": {
-      "programmes": 38,
-      "next_24h": 15,
+      "programmes": 42,
+      "next_24h": 14,
       "next_48h": 29,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "TİVİBU.SPOR.2.tr": {
-      "programmes": 14,
+      "programmes": 17,
       "next_24h": 6,
       "next_48h": 11,
       "sources": [
@@ -307,7 +307,7 @@
       ]
     },
     "TİVİBU.SPOR.3.tr": {
-      "programmes": 14,
+      "programmes": 17,
       "next_24h": 6,
       "next_48h": 11,
       "sources": [
@@ -315,7 +315,7 @@
       ]
     },
     "TİVİBU.SPOR.4.tr": {
-      "programmes": 14,
+      "programmes": 16,
       "next_24h": 6,
       "next_48h": 11,
       "sources": [
@@ -323,72 +323,71 @@
       ]
     },
     "EUROSPORT.1.HD.tr": {
-      "programmes": 79,
-      "next_24h": 16,
-      "next_48h": 31,
+      "programmes": 71,
+      "next_24h": 17,
+      "next_48h": 32,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "EUROSPORT.2.HD.tr": {
-      "programmes": 97,
-      "next_24h": 23,
-      "next_48h": 46,
+      "programmes": 83,
+      "next_24h": 24,
+      "next_48h": 42,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TRT.SPOR.HD.tr": {
-      "programmes": 64,
+      "programmes": 31,
       "next_24h": 26,
-      "next_48h": 41,
+      "next_48h": 28,
       "sources": [
-        "epgshare-tr1",
         "iptv-epg-tr"
       ]
     },
     "TRT.SPOR.YILDIZ.tr": {
-      "programmes": 68,
-      "next_24h": 43,
-      "next_48h": 59,
+      "programmes": 41,
+      "next_24h": 32,
+      "next_48h": 32,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "A.SPOR.HD.tr": {
-      "programmes": 71,
+      "programmes": 61,
       "next_24h": 16,
-      "next_48h": 31,
+      "next_48h": 28,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "FB.TV.tr": {
-      "programmes": 191,
-      "next_24h": 27,
-      "next_48h": 57,
+      "programmes": 172,
+      "next_24h": 32,
+      "next_48h": 63,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TİVİ6.tr": {
-      "programmes": 10,
-      "next_24h": 6,
-      "next_48h": 6,
+      "programmes": 20,
+      "next_24h": 17,
+      "next_48h": 17,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "TV.4.tr": {
-      "programmes": 62,
-      "next_24h": 25,
+      "programmes": 73,
+      "next_24h": 24,
       "next_48h": 48,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "SİNEMA.TV.2.HD.tr": {
-      "programmes": 32,
+      "programmes": 37,
       "next_24h": 12,
       "next_48h": 24,
       "sources": [
@@ -396,7 +395,7 @@
       ]
     },
     "SİNEMA.TV.1001.HD.tr": {
-      "programmes": 32,
+      "programmes": 35,
       "next_24h": 12,
       "next_48h": 23,
       "sources": [
@@ -404,40 +403,42 @@
       ]
     },
     "SİNEMA.AİLE.HD.tr": {
-      "programmes": 34,
+      "programmes": 41,
       "next_24h": 13,
-      "next_48h": 25,
+      "next_48h": 26,
       "sources": [
-        "epgshare-tr1"
+        "epgshare-tr1",
+        "epgshare-tr3"
       ]
     },
     "SİNEMA.AİLE.2.HD.tr": {
-      "programmes": 35,
+      "programmes": 42,
       "next_24h": 13,
-      "next_48h": 25,
+      "next_48h": 27,
       "sources": [
         "epgshare-tr1",
         "epgshare-tr3"
       ]
     },
     "SİNEMA.TV.AKSİYON.HD.tr": {
-      "programmes": 34,
+      "programmes": 39,
       "next_24h": 13,
-      "next_48h": 24,
+      "next_48h": 26,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "SİNEMA.AKSİYON.2.HD.tr": {
-      "programmes": 33,
-      "next_24h": 13,
-      "next_48h": 25,
+      "programmes": 39,
+      "next_24h": 14,
+      "next_48h": 26,
       "sources": [
-        "epgshare-tr1"
+        "epgshare-tr1",
+        "epgshare-tr3"
       ]
     },
     "SİNEMA.KOMEDİ.HD.tr": {
-      "programmes": 46,
+      "programmes": 40,
       "next_24h": 13,
       "next_48h": 26,
       "sources": [
@@ -446,7 +447,7 @@
       ]
     },
     "SİNEMA.1002.HD.tr": {
-      "programmes": 42,
+      "programmes": 35,
       "next_24h": 12,
       "next_48h": 23,
       "sources": [
@@ -461,15 +462,15 @@
       "sources": []
     },
     "FX.HD.tr": {
-      "programmes": 67,
-      "next_24h": 26,
-      "next_48h": 37,
+      "programmes": 50,
+      "next_24h": 28,
+      "next_48h": 46,
       "sources": [
         "epgshare-tr1"
       ]
     },
     "TEVE2.HD.tr": {
-      "programmes": 65,
+      "programmes": 58,
       "next_24h": 14,
       "next_48h": 27,
       "sources": [
@@ -477,15 +478,15 @@
       ]
     },
     "TRT.HABER.HD.tr": {
-      "programmes": 144,
+      "programmes": 129,
       "next_24h": 23,
-      "next_48h": 45,
+      "next_48h": 43,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "HABERTÜRK.HD.tr": {
-      "programmes": 91,
+      "programmes": 80,
       "next_24h": 19,
       "next_48h": 37,
       "sources": [
@@ -493,15 +494,15 @@
       ]
     },
     "CNN.TÜRK.HD.tr": {
-      "programmes": 260,
-      "next_24h": 58,
-      "next_48h": 114,
+      "programmes": 218,
+      "next_24h": 57,
+      "next_48h": 113,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "A.HABER.HD.tr": {
-      "programmes": 93,
+      "programmes": 82,
       "next_24h": 22,
       "next_48h": 43,
       "sources": [
@@ -509,7 +510,7 @@
       ]
     },
     "TRT.World.HD.tr": {
-      "programmes": 308,
+      "programmes": 280,
       "next_24h": 46,
       "next_48h": 91,
       "sources": [
@@ -517,23 +518,23 @@
       ]
     },
     "ÜLKE.TV.HD.tr": {
-      "programmes": 114,
+      "programmes": 103,
       "next_24h": 14,
-      "next_48h": 27,
+      "next_48h": 29,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "NTV.HD.tr": {
-      "programmes": 482,
-      "next_24h": 75,
-      "next_48h": 148,
+      "programmes": 425,
+      "next_24h": 74,
+      "next_48h": 147,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "A2.HD.tr": {
-      "programmes": 54,
+      "programmes": 48,
       "next_24h": 12,
       "next_48h": 23,
       "sources": [
@@ -541,24 +542,24 @@
       ]
     },
     "24.HD.tr": {
-      "programmes": 46,
+      "programmes": 64,
       "next_24h": 17,
-      "next_48h": 34,
+      "next_48h": 36,
       "sources": [
         "epgshare-tr1",
         "epgshare-tr3"
       ]
     },
     "360.HD.tr": {
-      "programmes": 85,
+      "programmes": 76,
       "next_24h": 17,
-      "next_48h": 33,
+      "next_48h": 34,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "HABER.GLOBAL.HD.tr": {
-      "programmes": 85,
+      "programmes": 75,
       "next_24h": 14,
       "next_48h": 27,
       "sources": [
@@ -566,15 +567,15 @@
       ]
     },
     "TGRT.HABER.HD.tr": {
-      "programmes": 209,
-      "next_24h": 31,
+      "programmes": 189,
+      "next_24h": 29,
       "next_48h": 60,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TELE1.tr": {
-      "programmes": 179,
+      "programmes": 162,
       "next_24h": 28,
       "next_48h": 55,
       "sources": [
@@ -582,15 +583,15 @@
       ]
     },
     "BLOOMBERG.HT.HD.tr": {
-      "programmes": 161,
-      "next_24h": 33,
-      "next_48h": 69,
+      "programmes": 140,
+      "next_24h": 36,
+      "next_48h": 73,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "FLASH.HABER.tr": {
-      "programmes": 275,
+      "programmes": 308,
       "next_24h": 101,
       "next_48h": 201,
       "sources": [
@@ -598,23 +599,23 @@
       ]
     },
     "TVNET.HD.tr": {
-      "programmes": 258,
+      "programmes": 231,
       "next_24h": 37,
-      "next_48h": 74,
+      "next_48h": 76,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "BEYAZ.TV.HD.tr": {
-      "programmes": 89,
+      "programmes": 82,
       "next_24h": 15,
-      "next_48h": 29,
+      "next_48h": 28,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "KRT.TV.tr": {
-      "programmes": 66,
+      "programmes": 61,
       "next_24h": 11,
       "next_48h": 21,
       "sources": [
@@ -622,7 +623,7 @@
       ]
     },
     "SÖZCÜ.TV.tr": {
-      "programmes": 34,
+      "programmes": 38,
       "next_24h": 13,
       "next_48h": 25,
       "sources": [
@@ -630,7 +631,7 @@
       ]
     },
     "HALK.TV.tr": {
-      "programmes": 60,
+      "programmes": 54,
       "next_24h": 10,
       "next_48h": 19,
       "sources": [
@@ -638,24 +639,24 @@
       ]
     },
     "TV100.tr": {
-      "programmes": 58,
-      "next_24h": 9,
+      "programmes": 52,
+      "next_24h": 11,
       "next_48h": 19,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "ULUSAL.KANAL.tr": {
-      "programmes": 31,
+      "programmes": 37,
       "next_24h": 12,
-      "next_48h": 22,
+      "next_48h": 23,
       "sources": [
         "epgshare-tr1",
         "epgshare-tr3"
       ]
     },
     "NATIONAL.GEOGRAPHIC.HD.tr": {
-      "programmes": 184,
+      "programmes": 167,
       "next_24h": 29,
       "next_48h": 57,
       "sources": [
@@ -663,7 +664,7 @@
       ]
     },
     "NATIONAL.GEOGRAPHIC.WILD.HD.tr": {
-      "programmes": 201,
+      "programmes": 183,
       "next_24h": 30,
       "next_48h": 59,
       "sources": [
@@ -671,23 +672,23 @@
       ]
     },
     "DISCOVERY.CHANNEL.HD.tr": {
-      "programmes": 236,
-      "next_24h": 36,
-      "next_48h": 69,
+      "programmes": 214,
+      "next_24h": 34,
+      "next_48h": 71,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TRT.BELGESEL.HD.tr": {
-      "programmes": 171,
-      "next_24h": 37,
-      "next_48h": 72,
+      "programmes": 150,
+      "next_24h": 38,
+      "next_48h": 73,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "KABLO.INFO.tr": {
-      "programmes": 15,
+      "programmes": 11,
       "next_24h": 6,
       "next_48h": 11,
       "sources": [
@@ -695,7 +696,7 @@
       ]
     },
     "LOVE.NATURE.HD.tr": {
-      "programmes": 75,
+      "programmes": 84,
       "next_24h": 28,
       "next_48h": 55,
       "sources": [
@@ -703,23 +704,23 @@
       ]
     },
     "TLC.tr": {
-      "programmes": 199,
-      "next_24h": 28,
+      "programmes": 186,
+      "next_24h": 32,
       "next_48h": 59,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "DMAX.HD.tr": {
-      "programmes": 206,
+      "programmes": 188,
       "next_24h": 32,
-      "next_48h": 63,
+      "next_48h": 64,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "BBC.EARTH.tr": {
-      "programmes": 62,
+      "programmes": 69,
       "next_24h": 25,
       "next_48h": 48,
       "sources": [
@@ -733,7 +734,7 @@
       "sources": []
     },
     "TARIM.TV.tr": {
-      "programmes": 18,
+      "programmes": 20,
       "next_24h": 7,
       "next_48h": 13,
       "sources": [
@@ -741,15 +742,15 @@
       ]
     },
     "TARIH.TV.tr": {
-      "programmes": 192,
+      "programmes": 174,
       "next_24h": 29,
-      "next_48h": 57,
+      "next_48h": 58,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TRT.TÜRK.tr": {
-      "programmes": 205,
+      "programmes": 186,
       "next_24h": 34,
       "next_48h": 67,
       "sources": [
@@ -757,31 +758,31 @@
       ]
     },
     "DİYANET.TV.tr": {
-      "programmes": 98,
-      "next_24h": 37,
-      "next_48h": 75,
+      "programmes": 75,
+      "next_24h": 35,
+      "next_48h": 67,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TRT.ÇOCUK.HD.tr": {
-      "programmes": 384,
+      "programmes": 340,
       "next_24h": 70,
-      "next_48h": 139,
+      "next_48h": 140,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "CARTOON.NETWORK.tr": {
-      "programmes": 770,
-      "next_24h": 114,
-      "next_48h": 233,
+      "programmes": 708,
+      "next_24h": 120,
+      "next_48h": 239,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "DISNEY.JUNIOR.tr": {
-      "programmes": 660,
+      "programmes": 595,
       "next_24h": 100,
       "next_48h": 199,
       "sources": [
@@ -789,24 +790,24 @@
       ]
     },
     "MİNİKA.ÇOCUK.tr": {
-      "programmes": 149,
+      "programmes": 240,
       "next_24h": 52,
-      "next_48h": 103,
+      "next_48h": 119,
       "sources": [
         "epgshare-tr1",
         "epgshare-tr3"
       ]
     },
     "Nick.JR.tr": {
-      "programmes": 519,
+      "programmes": 465,
       "next_24h": 77,
-      "next_48h": 155,
+      "next_48h": 159,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "NICKTOONS.tr": {
-      "programmes": 192,
+      "programmes": 217,
       "next_24h": 71,
       "next_48h": 141,
       "sources": [
@@ -814,15 +815,15 @@
       ]
     },
     "BABYTV.tr": {
-      "programmes": 2407,
-      "next_24h": 365,
-      "next_48h": 732,
+      "programmes": 2180,
+      "next_24h": 367,
+      "next_48h": 734,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "CARTOONITO.tr": {
-      "programmes": 843,
+      "programmes": 762,
       "next_24h": 129,
       "next_48h": 257,
       "sources": [
@@ -830,31 +831,32 @@
       ]
     },
     "TRT.2.HD.tr": {
-      "programmes": 100,
-      "next_24h": 37,
-      "next_48h": 72,
+      "programmes": 78,
+      "next_24h": 35,
+      "next_48h": 70,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "AKİT.TV.HD.tr": {
-      "programmes": 40,
-      "next_24h": 15,
-      "next_48h": 28,
+      "programmes": 41,
+      "next_24h": 14,
+      "next_48h": 27,
       "sources": [
-        "epgshare-tr1"
+        "epgshare-tr1",
+        "epgshare-tr3"
       ]
     },
     "BENGÜTÜRK.tr": {
-      "programmes": 91,
-      "next_24h": 14,
-      "next_48h": 29,
+      "programmes": 81,
+      "next_24h": 15,
+      "next_48h": 32,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "ÇİFTÇİ.TV.tr": {
-      "programmes": 66,
+      "programmes": 75,
       "next_24h": 25,
       "next_48h": 49,
       "sources": [
@@ -862,88 +864,90 @@
       ]
     },
     "TRT.3.tr": {
-      "programmes": 45,
-      "next_24h": 24,
-      "next_48h": 38,
+      "programmes": 30,
+      "next_24h": 25,
+      "next_48h": 27,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "MİNİKA.GO.tr": {
-      "programmes": 125,
+      "programmes": 113,
       "next_24h": 44,
-      "next_48h": 87,
+      "next_48h": 103,
       "sources": [
         "epgshare-tr1",
         "epgshare-tr3"
       ]
     },
     "EKOTÜRK.HD.tr": {
-      "programmes": 81,
-      "next_24h": 31,
-      "next_48h": 61,
+      "programmes": 82,
+      "next_24h": 33,
+      "next_48h": 54,
       "sources": [
-        "epgshare-tr1"
+        "epgshare-tr1",
+        "epgshare-tr3"
       ]
     },
     "VAV.TV.tr": {
-      "programmes": 109,
-      "next_24h": 24,
-      "next_48h": 45,
+      "programmes": 95,
+      "next_24h": 21,
+      "next_48h": 44,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "MELTEM.TV.tr": {
-      "programmes": 55,
-      "next_24h": 20,
-      "next_48h": 39,
+      "programmes": 59,
+      "next_24h": 21,
+      "next_48h": 40,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "TV5.tr": {
-      "programmes": 313,
+      "programmes": 358,
       "next_24h": 117,
-      "next_48h": 228,
+      "next_48h": 233,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "SPORTS.TV.HD.tr": {
-      "programmes": 45,
-      "next_24h": 18,
-      "next_48h": 30,
+      "programmes": 47,
+      "next_24h": 19,
+      "next_48h": 36,
       "sources": [
-        "epgshare-tr1"
+        "epgshare-tr1",
+        "epgshare-tr3"
       ]
     },
     "NICKELODEON.tr": {
-      "programmes": 420,
-      "next_24h": 66,
-      "next_48h": 129,
+      "programmes": 377,
+      "next_24h": 64,
+      "next_48h": 127,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "DA.VINCI.HD.tr": {
-      "programmes": 719,
-      "next_24h": 109,
-      "next_48h": 219,
+      "programmes": 655,
+      "next_24h": 111,
+      "next_48h": 222,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "W-SPORT.tr": {
-      "programmes": 30,
-      "next_24h": 19,
-      "next_48h": 27,
+      "programmes": 36,
+      "next_24h": 20,
+      "next_48h": 34,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "EKOL.TV.tr": {
-      "programmes": 15,
+      "programmes": 16,
       "next_24h": 6,
       "next_48h": 11,
       "sources": [
@@ -951,49 +955,49 @@
       ]
     },
     "CNBC-E.tr": {
-      "programmes": 95,
+      "programmes": 100,
       "next_24h": 36,
-      "next_48h": 72,
+      "next_48h": 68,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "A.PARA.HD.tr": {
-      "programmes": 138,
-      "next_24h": 32,
-      "next_48h": 62,
+      "programmes": 113,
+      "next_24h": 26,
+      "next_48h": 59,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "VIASAT.HISTORY.HD.tr": {
-      "programmes": 78,
-      "next_24h": 30,
-      "next_48h": 58,
+      "programmes": 89,
+      "next_24h": 29,
+      "next_48h": 57,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "HT.SPOR.tr": {
-      "programmes": 181,
-      "next_24h": 31,
-      "next_48h": 67,
+      "programmes": 160,
+      "next_24h": 37,
+      "next_48h": 71,
       "sources": [
         "iptv-epg-tr"
       ]
     },
     "TYT.TÜRK.tr": {
-      "programmes": 71,
-      "next_24h": 27,
-      "next_48h": 52,
+      "programmes": 58,
+      "next_24h": 26,
+      "next_48h": 51,
       "sources": [
         "epgshare-tr3"
       ]
     },
     "TRT.DIYANET.COCUK.tr": {
-      "programmes": 225,
-      "next_24h": 81,
-      "next_48h": 164,
+      "programmes": 186,
+      "next_24h": 82,
+      "next_48h": 167,
       "sources": [
         "epgshare-tr3"
       ]
@@ -1005,9 +1009,9 @@
       "sources": []
     },
     "HABİTAT.TV.tr": {
-      "programmes": 42,
-      "next_24h": 28,
-      "next_48h": 28,
+      "programmes": 189,
+      "next_24h": 60,
+      "next_48h": 123,
       "sources": [
         "epgshare-tr3"
       ]
@@ -1091,9 +1095,9 @@
       "sources": []
     },
     "GZT.TV.tr": {
-      "programmes": 92,
-      "next_24h": 60,
-      "next_48h": 81,
+      "programmes": 56,
+      "next_24h": 42,
+      "next_48h": 42,
       "sources": [
         "iptv-epg-tr"
       ]
