@@ -12,8 +12,8 @@ KANAL.7.HD.tr,TR: KANAL 7 HD,iptv-epg-tr,KANAL7.tr,exact-name,90,16
 beIN.SPORTS.HABER.tr,TR: beIN SPORTS Haber ʜᴅ,iptv-epg-tr,,missing,0,0
 Beinsports.tr,TR: beIN SPORTS 1 sᴅ (576p)⚽️,iptv-epg-tr,beINSPORTS1.tr,matched-without-programmes,0,0
 Beinsports.2.tr,TR: beIN SPORTS 2 ʜᴅ (720p),iptv-epg-tr,beINSPORTS2.tr,matched-without-programmes,0,0
-Beinsports.3.tr,TR: beIN SPORTS 3 ʜᴅ (720p),iptv-epg-tr,beINSPORTS3.tr,exact-name,83,17
-Beinsports.4.tr,TR: beIN SPORTS 4 ʜᴅ (720p),iptv-epg-tr,beINSPORTS4.tr,exact-name,91,17
+Beinsports.3.tr,TR: beIN SPORTS 3 ʜᴅ (720p),iptv-epg-tr,beINSPORTS3.tr,exact-name,79,18
+Beinsports.4.tr,TR: beIN SPORTS 4 ʜᴅ (720p),iptv-epg-tr,beINSPORTS4.tr,exact-name,87,16
 beIN.SPORTS.MAX.1.tr,TR:beIN SPORTS MAX  1 ʜᴅ 1080 50 FPS,iptv-epg-tr,beINSPORTSMAX 1.tr,matched-without-programmes,0,0
 beIN.SPORTS.MAX.2.tr,TR:beIN SPORTS MAX  2 ʜᴅ 1080 50 FPS,iptv-epg-tr,beINSPORTSMAX 2.tr,matched-without-programmes,0,0
 S.SPORT.tr,TR: S Sport 1 ʜᴅ (720p),iptv-epg-tr,,missing,0,0
@@ -24,12 +24,12 @@ TİVİBU.SPOR.1.tr,TR: TIVIBU SPOR 1 HD,iptv-epg-tr,,missing,0,0
 TİVİBU.SPOR.2.tr,TR: TIVIBU SPOR 2 HD,iptv-epg-tr,,missing,0,0
 TİVİBU.SPOR.3.tr,TR: TIVIBU SPOR 3 HD,iptv-epg-tr,,missing,0,0
 TİVİBU.SPOR.4.tr,TR: TIVIBU SPOR 4 HD,iptv-epg-tr,,missing,0,0
-EUROSPORT.1.HD.tr,TR: EUROSPORT 1 HD,iptv-epg-tr,Eurosport1.tr,exact-name,153,19
-EUROSPORT.2.HD.tr,TR: EUROSPORT 2 HD,iptv-epg-tr,Eurosport2.tr,exact-name,148,23
+EUROSPORT.1.HD.tr,TR: EUROSPORT 1 HD,iptv-epg-tr,Eurosport1.tr,exact-name,153,21
+EUROSPORT.2.HD.tr,TR: EUROSPORT 2 HD,iptv-epg-tr,Eurosport2.tr,exact-name,148,22
 TRT.SPOR.HD.tr,TR: TRT SPOR HD,iptv-epg-tr,TRTSPOR.tr,exact-name,62,20
-TRT.SPOR.YILDIZ.tr,TR: TRT SPOR YILDIZ HD,iptv-epg-tr,TRTSPORYILDIZ.tr,exact-name,120,33
+TRT.SPOR.YILDIZ.tr,TR: TRT SPOR YILDIZ HD,iptv-epg-tr,TRTSPORYILDIZ.tr,exact-name,120,40
 A.SPOR.HD.tr,TR: A SPOR HD,iptv-epg-tr,ASpor.tr,exact-name,103,15
-FB.TV.tr,TR: FB TV,iptv-epg-tr,FBTV.tr,exact-name,200,25
+FB.TV.tr,TR: FB TV,iptv-epg-tr,FBTV.tr,exact-name,200,27
 TİVİ6.tr,TR: TIVI 6 HD,iptv-epg-tr,,missing,0,0
 TV.4.tr,TR: TV4 HD,iptv-epg-tr,,missing,0,0
 SİNEMA.TV.2.HD.tr,TR: SiNEMA TV 2 FHD,iptv-epg-tr,SinemaTV2.tr,matched-without-programmes,0,0
@@ -48,15 +48,15 @@ HABERTÜRK.HD.tr,TR: HABER TURK HD,iptv-epg-tr,HABERTURK.tr,exact-name,129,21
 CNN.TÜRK.HD.tr,TR: CNN TURK HD,iptv-epg-tr,CNNTÜRK.tr,exact-name,379,49
 A.HABER.HD.tr,TR: A HABER HD,iptv-epg-tr,AHaber.tr,exact-name,137,19
 TRT.World.HD.tr,TR: TRT WORLD HD,iptv-epg-tr,TRTWorld.tr,exact-name,327,50
-ÜLKE.TV.HD.tr,TR: ULKE TV HD,iptv-epg-tr,UlkeTV.tr,exact-name,110,22
-NTV.HD.tr,TR: NTV HD,iptv-epg-tr,NTV.tr,exact-name,506,69
+ÜLKE.TV.HD.tr,TR: ULKE TV HD,iptv-epg-tr,UlkeTV.tr,exact-name,110,23
+NTV.HD.tr,TR: NTV HD,iptv-epg-tr,NTV.tr,exact-name,506,71
 A2.HD.tr,TR: A2 FHD,iptv-epg-tr,A2.tr,exact-name,77,12
 24.HD.tr,TR: 24 TV HD,iptv-epg-tr,,missing,0,0
-360.HD.tr,TR: 360 HD,iptv-epg-tr,360.tr,exact-name,118,19
+360.HD.tr,TR: 360 HD,iptv-epg-tr,360.tr,exact-name,118,21
 HABER.GLOBAL.HD.tr,TR: HABER GLOBAL HD,iptv-epg-tr,HABERGLOBAL.tr,exact-name,88,13
 TGRT.HABER.HD.tr,TR: TGRT HABER HD,iptv-epg-tr,TGRTHaber.tr,exact-name,217,38
 TELE1.tr,TR: TELE 1 HD,iptv-epg-tr,TELE1.tr,exact-id,49,8
-BLOOMBERG.HT.HD.tr,TR: Bloomberg HT HD,iptv-epg-tr,BloombergHT.tr,exact-name,72,29
+BLOOMBERG.HT.HD.tr,TR: Bloomberg HT HD,iptv-epg-tr,BloombergHT.tr,exact-name,72,28
 FLASH.HABER.tr,TR: FLASH TV FHD,iptv-epg-tr,,missing,0,0
 TVNET.HD.tr,TR: TVNET HD,iptv-epg-tr,TVNET.tr,exact-name,268,42
 BEYAZ.TV.HD.tr,TR: BEYAZ TV HD,iptv-epg-tr,BEYAZTV.tr,exact-name,81,17
@@ -67,34 +67,34 @@ TV100.tr,TR: TV 100 HD,iptv-epg-tr,TV100.tr,exact-id,84,18
 ULUSAL.KANAL.tr,TR: Ulusal Kanal HD,iptv-epg-tr,,missing,0,0
 NATIONAL.GEOGRAPHIC.HD.tr,TR: NAT GEO HD,iptv-epg-tr,NationalGeographic.tr,exact-name,196,29
 NATIONAL.GEOGRAPHIC.WILD.HD.tr,TR: NAT GEO WILD HD,iptv-epg-tr,NatGeoWild.tr,exact-name,206,30
-DISCOVERY.CHANNEL.HD.tr,TR: DISCOVERY CHANNEL HD,iptv-epg-tr,DiscoveryChannel.tr,exact-name,261,37
-TRT.BELGESEL.HD.tr,TR: TRT BELGESEL FHD,iptv-epg-tr,TRTBelgesel.tr,exact-name,72,33
+DISCOVERY.CHANNEL.HD.tr,TR: DISCOVERY CHANNEL HD,iptv-epg-tr,DiscoveryChannel.tr,exact-name,261,36
+TRT.BELGESEL.HD.tr,TR: TRT BELGESEL FHD,iptv-epg-tr,TRTBelgesel.tr,exact-name,72,32
 KABLO.INFO.tr,TR: IDX DISCOVERY HD,iptv-epg-tr,,missing,0,0
 LOVE.NATURE.HD.tr,TR: LOVE NATURE HD,iptv-epg-tr,,missing,0,0
-TLC.tr,TR: TLC HD,iptv-epg-tr,TLC.tr,exact-id,206,33
-DMAX.HD.tr,TR: DMAX HD,iptv-epg-tr,DMAX.tr,exact-name,218,30
+TLC.tr,TR: TLC HD,iptv-epg-tr,TLC.tr,exact-id,206,32
+DMAX.HD.tr,TR: DMAX HD,iptv-epg-tr,DMAX.tr,exact-name,218,32
 BBC.EARTH.tr,TR: BBC EARTH HD,iptv-epg-tr,BBCEARTH.tr,matched-without-programmes,0,0
 TRT Belgesel HD (390),TR: TGRT BELGESEL HD,iptv-epg-tr,,missing,0,0
 TARIM.TV.tr,TR: TARIM TV HD,iptv-epg-tr,,missing,0,0
-TARIH.TV.tr,TR: TARIH TV HD,iptv-epg-tr,TARIHTV.tr,exact-name,200,31
-TRT.TÜRK.tr,TR: TRT TURK,iptv-epg-tr,TRTTURK.tr,exact-name,85,42
-DİYANET.TV.tr,TR: TRT DIYANET,iptv-epg-tr,DiyanetTV.tr,exact-name,86,43
+TARIH.TV.tr,TR: TARIH TV HD,iptv-epg-tr,TARIHTV.tr,exact-name,200,30
+TRT.TÜRK.tr,TR: TRT TURK,iptv-epg-tr,TRTTURK.tr,exact-name,85,40
+DİYANET.TV.tr,TR: TRT DIYANET,iptv-epg-tr,DiyanetTV.tr,exact-name,86,44
 TRT.ÇOCUK.HD.tr,TR: TRT COCUK,iptv-epg-tr,TRTÇocuk.tr,exact-name,428,66
-CARTOON.NETWORK.tr,TR: Sevimli Dostlar HD,iptv-epg-tr,CartoonNetwork.tr,exact-name,803,113
-DISNEY.JUNIOR.tr,TR: Disney Junior,iptv-epg-tr,DisneyJunior.tr,exact-name,704,92
+CARTOON.NETWORK.tr,TR: Sevimli Dostlar HD,iptv-epg-tr,CartoonNetwork.tr,exact-name,803,114
+DISNEY.JUNIOR.tr,TR: Disney Junior,iptv-epg-tr,DisneyJunior.tr,exact-name,704,91
 MİNİKA.ÇOCUK.tr,TR: MINIKA COCUK,iptv-epg-tr,,missing,0,0
 Nick.JR.tr,TR: NICK JR,iptv-epg-tr,NickJr.tr,exact-name,540,79
 NICKTOONS.tr,TR: NickToons HD,iptv-epg-tr,,missing,0,0
-BABYTV.tr,TR: BABY TV,iptv-epg-tr,BabyTV.tr,exact-name,2523,363
+BABYTV.tr,TR: BABY TV,iptv-epg-tr,BabyTV.tr,exact-name,2523,367
 CARTOONITO.tr,TR: Cartoonito HD,iptv-epg-tr,Cartoonito.tr,exact-name,882,127
-TRT.2.HD.tr,TR: TRT 2 HD,iptv-epg-tr,TRT2.tr,exact-name,209,29
+TRT.2.HD.tr,TR: TRT 2 HD,iptv-epg-tr,TRT2.tr,exact-name,209,30
 AKİT.TV.HD.tr,TR: AKIT TV HD,iptv-epg-tr,,missing,0,0
 BENGÜTÜRK.tr,TR: BENGUTURK TV HD,iptv-epg-tr,BengütürkTV.tr,exact-name,92,15
 ÇİFTÇİ.TV.tr,TR: Ciftci TV HD,iptv-epg-tr,,missing,0,0
 TRT.3.tr,TR: TRT 3 SPOR,iptv-epg-tr,,missing,0,0
 MİNİKA.GO.tr,TR: Minika GO,iptv-epg-tr,,missing,0,0
 EKOTÜRK.HD.tr,TR: EKOTURK FHD,iptv-epg-tr,,missing,0,0
-VAV.TV.tr,TR: VAV TV HD,iptv-epg-tr,VAVTV.tr,exact-name,156,24
+VAV.TV.tr,TR: VAV TV HD,iptv-epg-tr,VAVTV.tr,exact-name,156,23
 MELTEM.TV.tr,TR: MELTEM TV,iptv-epg-tr,,missing,0,0
 TV5.tr,TR: TV5 HD,iptv-epg-tr,,missing,0,0
 SPORTS.TV.HD.tr,TR: SPORTS TV,iptv-epg-tr,,missing,0,0
@@ -103,7 +103,7 @@ DA.VINCI.HD.tr,TR: Da Vinci HD,iptv-epg-tr,DaVinci.tr,exact-name,747,103
 W-SPORT.tr,TR: W-SPORT ʜᴅ 1080,iptv-epg-tr,,missing,0,0
 EKOL.TV.tr,TR: Ekol TV HD,iptv-epg-tr,,missing,0,0
 CNBC-E.tr,TR: CNBC-e HD,iptv-epg-tr,,missing,0,0
-A.PARA.HD.tr,TR: A PARA HD,iptv-epg-tr,APara.tr,exact-name,206,27
+A.PARA.HD.tr,TR: A PARA HD,iptv-epg-tr,APara.tr,exact-name,206,25
 VIASAT.HISTORY.HD.tr,TR: VIASAT HISTORY,iptv-epg-tr,,missing,0,0
 HT.SPOR.tr,TR: HT SPOR 4K,iptv-epg-tr,HTSPOR.tr,exact-name,222,25
 TYT.TÜRK.tr,TR: TYT TURK,iptv-epg-tr,,missing,0,0
@@ -123,7 +123,7 @@ BEIN.BOXOFFICE.3.tr,TR: beIN BOXOFFICE 3 HD,iptv-epg-tr,,missing,0,0
 BEIN.GURME.tr,TR: beIN GURME HD,iptv-epg-tr,,missing,0,0
 BEIN.IZ.tr,TR: beIN IZ TV HD,iptv-epg-tr,,missing,0,0
 DOCU.SCREEN.tr,TR: DOCU SCREEN HD,iptv-epg-tr,,missing,0,0
-GZT.TV.tr,TR: GZT TV,iptv-epg-tr,GZTTV.tr,exact-name,106,57
+GZT.TV.tr,TR: GZT TV,iptv-epg-tr,GZTTV.tr,exact-name,106,55
 TRT1.tr,TR: TRT 1 HD,epgshare-tr1,TRT.1.HD.tr,variant,39,16
 TRT1.HD.tr,TR: TRT 1 FHD,epgshare-tr1,TRT.1.HD.tr,variant,39,16
 STAR.TV.HD.tr,TR: STAR HD,epgshare-tr1,STAR.TV.HD.tr,exact-id,35,13
@@ -134,11 +134,11 @@ NOW.tr,TR: NOW TV  HD,epgshare-tr1,,missing,0,0
 TV8.HD.tr,TR: TV8 HD,epgshare-tr1,TV8.HD.tr,exact-id,32,12
 "TV8,5.HD.tr",TR: TV8.5 FHD,epgshare-tr1,,missing,0,0
 KANAL.7.HD.tr,TR: KANAL 7 HD,epgshare-tr1,KANAL.7.HD.tr,exact-id,45,16
-beIN.SPORTS.HABER.tr,TR: beIN SPORTS Haber ʜᴅ,epgshare-tr1,Bein.Sports.Haber.tr,variant,65,18
+beIN.SPORTS.HABER.tr,TR: beIN SPORTS Haber ʜᴅ,epgshare-tr1,Bein.Sports.Haber.tr,variant,65,16
 Beinsports.tr,TR: beIN SPORTS 1 sᴅ (576p)⚽️,epgshare-tr1,Beinsports.tr,exact-id,48,11
-Beinsports.2.tr,TR: beIN SPORTS 2 ʜᴅ (720p),epgshare-tr1,Beinsports.2.tr,exact-id,54,18
-Beinsports.3.tr,TR: beIN SPORTS 3 ʜᴅ (720p),epgshare-tr1,Beinsports.3.tr,exact-id,53,17
-Beinsports.4.tr,TR: beIN SPORTS 4 ʜᴅ (720p),epgshare-tr1,Beinsports.4.tr,exact-id,55,16
+Beinsports.2.tr,TR: beIN SPORTS 2 ʜᴅ (720p),epgshare-tr1,Beinsports.2.tr,exact-id,54,17
+Beinsports.3.tr,TR: beIN SPORTS 3 ʜᴅ (720p),epgshare-tr1,Beinsports.3.tr,exact-id,53,18
+Beinsports.4.tr,TR: beIN SPORTS 4 ʜᴅ (720p),epgshare-tr1,Beinsports.4.tr,exact-id,55,17
 beIN.SPORTS.MAX.1.tr,TR:beIN SPORTS MAX  1 ʜᴅ 1080 50 FPS,epgshare-tr1,beIN.SPORTS.MAX.1.tr,matched-without-programmes,0,0
 beIN.SPORTS.MAX.2.tr,TR:beIN SPORTS MAX  2 ʜᴅ 1080 50 FPS,epgshare-tr1,beIN.SPORTS.MAX.2.tr,matched-without-programmes,0,0
 S.SPORT.tr,TR: S Sport 1 ʜᴅ (720p),epgshare-tr1,,missing,0,0
@@ -149,8 +149,8 @@ TİVİBU.SPOR.1.tr,TR: TIVIBU SPOR 1 HD,epgshare-tr1,,missing,0,0
 TİVİBU.SPOR.2.tr,TR: TIVIBU SPOR 2 HD,epgshare-tr1,,missing,0,0
 TİVİBU.SPOR.3.tr,TR: TIVIBU SPOR 3 HD,epgshare-tr1,,missing,0,0
 TİVİBU.SPOR.4.tr,TR: TIVIBU SPOR 4 HD,epgshare-tr1,,missing,0,0
-EUROSPORT.1.HD.tr,TR: EUROSPORT 1 HD,epgshare-tr1,EUROSPORT.1.HD.tr,exact-id,58,19
-EUROSPORT.2.HD.tr,TR: EUROSPORT 2 HD,epgshare-tr1,EUROSPORT.2.TR.HD.tr,exact-name,55,20
+EUROSPORT.1.HD.tr,TR: EUROSPORT 1 HD,epgshare-tr1,EUROSPORT.1.HD.tr,exact-id,58,21
+EUROSPORT.2.HD.tr,TR: EUROSPORT 2 HD,epgshare-tr1,EUROSPORT.2.TR.HD.tr,exact-name,55,18
 TRT.SPOR.HD.tr,TR: TRT SPOR HD,epgshare-tr1,TRT.SPOR.HD.tr,exact-id,51,16
 TRT.SPOR.YILDIZ.tr,TR: TRT SPOR YILDIZ HD,epgshare-tr1,,missing,0,0
 A.SPOR.HD.tr,TR: A SPOR HD,epgshare-tr1,A.SPOR.HD.tr,exact-id,46,15
@@ -159,29 +159,29 @@ TİVİ6.tr,TR: TIVI 6 HD,epgshare-tr1,,missing,0,0
 TV.4.tr,TR: TV4 HD,epgshare-tr1,,missing,0,0
 SİNEMA.TV.2.HD.tr,TR: SiNEMA TV 2 FHD,epgshare-tr1,,missing,0,0
 SİNEMA.TV.1001.HD.tr,TR: SiNEMA TV 1001 FHD,epgshare-tr1,,missing,0,0
-SİNEMA.AİLE.HD.tr,TR: SiNEMA TV AiLE FHD,epgshare-tr1,SİNEMA.AİLE.HD.tr,exact-id,38,13
-SİNEMA.AİLE.2.HD.tr,TR: SiNEMA TV AiLE 2 FHD,epgshare-tr1,SİNEMA.AİLE.2.HD.tr,exact-id,38,13
+SİNEMA.AİLE.HD.tr,TR: SiNEMA TV AiLE FHD,epgshare-tr1,SİNEMA.AİLE.HD.tr,exact-id,38,14
+SİNEMA.AİLE.2.HD.tr,TR: SiNEMA TV AiLE 2 FHD,epgshare-tr1,SİNEMA.AİLE.2.HD.tr,exact-id,38,14
 SİNEMA.TV.AKSİYON.HD.tr,TR: SiNEMA TV AKSIYON FHD,epgshare-tr1,,missing,0,0
-SİNEMA.AKSİYON.2.HD.tr,TR: SiNEMA TV AKSIYON 2 FHD,epgshare-tr1,SİNEMA.AKSİYON.2.HD.tr,exact-id,39,14
-SİNEMA.KOMEDİ.HD.tr,TR: SiNEMA TV KOMEDi FHD,epgshare-tr1,SİNEMA.KOMEDİ.HD.tr,exact-id,38,13
-SİNEMA.1002.HD.tr,TR: SiNEMA TV 1002 FHD,epgshare-tr1,SİNEMA.1002.tr,exact-name,33,13
+SİNEMA.AKSİYON.2.HD.tr,TR: SiNEMA TV AKSIYON 2 FHD,epgshare-tr1,SİNEMA.AKSİYON.2.HD.tr,exact-id,39,15
+SİNEMA.KOMEDİ.HD.tr,TR: SiNEMA TV KOMEDi FHD,epgshare-tr1,SİNEMA.KOMEDİ.HD.tr,exact-id,38,14
+SİNEMA.1002.HD.tr,TR: SiNEMA TV 1002 FHD,epgshare-tr1,SİNEMA.1002.tr,exact-name,33,12
 EPIC.DRAMA.tr,TR: EPIC DRAMA HD,epgshare-tr1,,missing,0,0
-FX.HD.tr,TR: FX HD,epgshare-tr1,FX.HD.tr,exact-id,100,45
+FX.HD.tr,TR: FX HD,epgshare-tr1,FX.HD.tr,exact-id,100,40
 TEVE2.HD.tr,TR: TEVE 2 HD,epgshare-tr1,TEVE2.HD.tr,exact-id,41,15
 TRT.HABER.HD.tr,TR: TRT HABER HD,epgshare-tr1,TRT.HABER.HD.tr,exact-id,76,29
 HABERTÜRK.HD.tr,TR: HABER TURK HD,epgshare-tr1,HABERTÜRK.HD.tr,exact-id,55,21
 CNN.TÜRK.HD.tr,TR: CNN TURK HD,epgshare-tr1,CNN.TÜRK.HD.tr,exact-id,34,12
 A.HABER.HD.tr,TR: A HABER HD,epgshare-tr1,A.HABER.HD.tr,exact-id,78,27
-TRT.World.HD.tr,TR: TRT WORLD HD,epgshare-tr1,TRT.WORLD.HD.tr,exact-name,152,51
-ÜLKE.TV.HD.tr,TR: ULKE TV HD,epgshare-tr1,ÜLKE.TV.HD.tr,exact-id,65,22
-NTV.HD.tr,TR: NTV HD,epgshare-tr1,NTV.HD.tr,exact-id,214,71
+TRT.World.HD.tr,TR: TRT WORLD HD,epgshare-tr1,TRT.WORLD.HD.tr,exact-name,152,50
+ÜLKE.TV.HD.tr,TR: ULKE TV HD,epgshare-tr1,ÜLKE.TV.HD.tr,exact-id,65,23
+NTV.HD.tr,TR: NTV HD,epgshare-tr1,NTV.HD.tr,exact-id,214,72
 A2.HD.tr,TR: A2 FHD,epgshare-tr1,A2.HD.tr,exact-id,33,12
 24.HD.tr,TR: 24 TV HD,epgshare-tr1,24.TV.HD.tr,variant,78,27
-360.HD.tr,TR: 360 HD,epgshare-tr1,360.HD.tr,exact-id,59,19
+360.HD.tr,TR: 360 HD,epgshare-tr1,360.HD.tr,exact-id,59,21
 HABER.GLOBAL.HD.tr,TR: HABER GLOBAL HD,epgshare-tr1,,missing,0,0
 TGRT.HABER.HD.tr,TR: TGRT HABER HD,epgshare-tr1,TGRT.HABER.tr,exact-name,106,38
 TELE1.tr,TR: TELE 1 HD,epgshare-tr1,,missing,0,0
-BLOOMBERG.HT.HD.tr,TR: Bloomberg HT HD,epgshare-tr1,BLOOMBERG.HT.HD.tr,exact-id,101,29
+BLOOMBERG.HT.HD.tr,TR: Bloomberg HT HD,epgshare-tr1,BLOOMBERG.HT.HD.tr,exact-id,101,28
 FLASH.HABER.tr,TR: FLASH TV FHD,epgshare-tr1,,missing,0,0
 TVNET.HD.tr,TR: TVNET HD,epgshare-tr1,TVNET.HD.tr,exact-id,122,42
 BEYAZ.TV.HD.tr,TR: BEYAZ TV HD,epgshare-tr1,BEYAZ.TV.HD.tr,exact-id,45,17
@@ -193,24 +193,24 @@ ULUSAL.KANAL.tr,TR: Ulusal Kanal HD,epgshare-tr1,ULUSAL.KANAL.tr,exact-id,40,15
 NATIONAL.GEOGRAPHIC.HD.tr,TR: NAT GEO HD,epgshare-tr1,NATIONAL.GEOGRAPHIC.HD.tr,exact-id,84,29
 NATIONAL.GEOGRAPHIC.WILD.HD.tr,TR: NAT GEO WILD HD,epgshare-tr1,NATIONAL.GEOGRAPHIC.WILD.tr,matched-without-programmes,0,0
 DISCOVERY.CHANNEL.HD.tr,TR: DISCOVERY CHANNEL HD,epgshare-tr1,,missing,0,0
-TRT.BELGESEL.HD.tr,TR: TRT BELGESEL FHD,epgshare-tr1,TRT.BELGESEL.HD.tr,exact-id,92,31
+TRT.BELGESEL.HD.tr,TR: TRT BELGESEL FHD,epgshare-tr1,TRT.BELGESEL.HD.tr,exact-id,92,30
 KABLO.INFO.tr,TR: IDX DISCOVERY HD,epgshare-tr1,KABLO.INFO.tr,exact-id,15,6
 LOVE.NATURE.HD.tr,TR: LOVE NATURE HD,epgshare-tr1,,missing,0,0
-TLC.tr,TR: TLC HD,epgshare-tr1,TLC.tr,exact-id,92,34
+TLC.tr,TR: TLC HD,epgshare-tr1,TLC.tr,exact-id,92,33
 DMAX.HD.tr,TR: DMAX HD,epgshare-tr1,DMAX.HD.tr,exact-id,51,18
 BBC.EARTH.tr,TR: BBC EARTH HD,epgshare-tr1,,missing,0,0
 TRT Belgesel HD (390),TR: TGRT BELGESEL HD,epgshare-tr1,,missing,0,0
 TARIM.TV.tr,TR: TARIM TV HD,epgshare-tr1,,missing,0,0
 TARIH.TV.tr,TR: TARIH TV HD,epgshare-tr1,,missing,0,0
-TRT.TÜRK.tr,TR: TRT TURK,epgshare-tr1,TRT.TÜRK.tr,exact-id,108,36
+TRT.TÜRK.tr,TR: TRT TURK,epgshare-tr1,TRT.TÜRK.tr,exact-id,108,37
 DİYANET.TV.tr,TR: TRT DIYANET,epgshare-tr1,,missing,0,0
 TRT.ÇOCUK.HD.tr,TR: TRT COCUK,epgshare-tr1,TRT.ÇOCUK.HD.tr,exact-id,201,66
-CARTOON.NETWORK.tr,TR: Sevimli Dostlar HD,epgshare-tr1,CARTOON.NETWORK.tr,exact-id,326,113
+CARTOON.NETWORK.tr,TR: Sevimli Dostlar HD,epgshare-tr1,CARTOON.NETWORK.tr,exact-id,326,114
 DISNEY.JUNIOR.tr,TR: Disney Junior,epgshare-tr1,,missing,0,0
 MİNİKA.ÇOCUK.tr,TR: MINIKA COCUK,epgshare-tr1,MİNİKA.ÇOCUK.tr,exact-id,156,53
 Nick.JR.tr,TR: NICK JR,epgshare-tr1,,missing,0,0
 NICKTOONS.tr,TR: NickToons HD,epgshare-tr1,,missing,0,0
-BABYTV.tr,TR: BABY TV,epgshare-tr1,BABY.TV.tr,exact-name,1096,363
+BABYTV.tr,TR: BABY TV,epgshare-tr1,BABY.TV.tr,exact-name,1096,367
 CARTOONITO.tr,TR: Cartoonito HD,epgshare-tr1,,missing,0,0
 TRT.2.HD.tr,TR: TRT 2 HD,epgshare-tr1,,missing,0,0
 AKİT.TV.HD.tr,TR: AKIT TV HD,epgshare-tr1,AKİT.TV.tr,exact-name,38,14
@@ -218,7 +218,7 @@ BENGÜTÜRK.tr,TR: BENGUTURK TV HD,epgshare-tr1,,missing,0,0
 ÇİFTÇİ.TV.tr,TR: Ciftci TV HD,epgshare-tr1,,missing,0,0
 TRT.3.tr,TR: TRT 3 SPOR,epgshare-tr1,TRT.3.-..SPOR.tr,matched-without-programmes,0,0
 MİNİKA.GO.tr,TR: Minika GO,epgshare-tr1,MİNİKA.GO.tr,exact-id,124,42
-EKOTÜRK.HD.tr,TR: EKOTURK FHD,epgshare-tr1,EKOTÜRK.tr,exact-name,112,42
+EKOTÜRK.HD.tr,TR: EKOTURK FHD,epgshare-tr1,EKOTÜRK.tr,exact-name,112,39
 VAV.TV.tr,TR: VAV TV HD,epgshare-tr1,,missing,0,0
 MELTEM.TV.tr,TR: MELTEM TV,epgshare-tr1,,missing,0,0
 TV5.tr,TR: TV5 HD,epgshare-tr1,,missing,0,0
@@ -228,7 +228,7 @@ DA.VINCI.HD.tr,TR: Da Vinci HD,epgshare-tr1,,missing,0,0
 W-SPORT.tr,TR: W-SPORT ʜᴅ 1080,epgshare-tr1,,missing,0,0
 EKOL.TV.tr,TR: Ekol TV HD,epgshare-tr1,,missing,0,0
 CNBC-E.tr,TR: CNBC-e HD,epgshare-tr1,,missing,0,0
-A.PARA.HD.tr,TR: A PARA HD,epgshare-tr1,A.PARA.tr,exact-name,74,27
+A.PARA.HD.tr,TR: A PARA HD,epgshare-tr1,A.PARA.tr,exact-name,74,25
 VIASAT.HISTORY.HD.tr,TR: VIASAT HISTORY,epgshare-tr1,,missing,0,0
 HT.SPOR.tr,TR: HT SPOR 4K,epgshare-tr1,,missing,0,0
 TYT.TÜRK.tr,TR: TYT TURK,epgshare-tr1,,missing,0,0
@@ -257,7 +257,7 @@ SHOW.TV.HD.tr,TR: SHOW HD,epgshare-tr3,SHOW.TV.HD.tr,exact-id,41,10
 KANAL.D.HD.tr,TR: KANAL D HD,epgshare-tr3,KANAL.D.HD.tr,exact-id,42,13
 NOW.tr,TR: NOW TV  HD,epgshare-tr3,NOW.tr,exact-id,51,13
 TV8.HD.tr,TR: TV8 HD,epgshare-tr3,TV8.HD.tr,exact-id,44,11
-"TV8,5.HD.tr",TR: TV8.5 FHD,epgshare-tr3,"TV8,5.HD.tr",exact-id,25,6
+"TV8,5.HD.tr",TR: TV8.5 FHD,epgshare-tr3,"TV8,5.HD.tr",exact-id,25,2
 KANAL.7.HD.tr,TR: KANAL 7 HD,epgshare-tr3,KANAL.7.HD.tr,exact-id,54,16
 beIN.SPORTS.HABER.tr,TR: beIN SPORTS Haber ʜᴅ,epgshare-tr3,,missing,0,0
 Beinsports.tr,TR: beIN SPORTS 1 sᴅ (576p)⚽️,epgshare-tr3,,missing,0,0
@@ -266,47 +266,47 @@ Beinsports.3.tr,TR: beIN SPORTS 3 ʜᴅ (720p),epgshare-tr3,,missing,0,0
 Beinsports.4.tr,TR: beIN SPORTS 4 ʜᴅ (720p),epgshare-tr3,,missing,0,0
 beIN.SPORTS.MAX.1.tr,TR:beIN SPORTS MAX  1 ʜᴅ 1080 50 FPS,epgshare-tr3,,missing,0,0
 beIN.SPORTS.MAX.2.tr,TR:beIN SPORTS MAX  2 ʜᴅ 1080 50 FPS,epgshare-tr3,,missing,0,0
-S.SPORT.tr,TR: S Sport 1 ʜᴅ (720p),epgshare-tr3,S.SPORT.tr,exact-id,55,21
-S.SPORT.2.tr,TR: S Sport 2 ʜᴅ (1080p),epgshare-tr3,S.SPORT.2.tr,exact-id,56,20
+S.SPORT.tr,TR: S Sport 1 ʜᴅ (720p),epgshare-tr3,S.SPORT.tr,exact-id,55,20
+S.SPORT.2.tr,TR: S Sport 2 ʜᴅ (1080p),epgshare-tr3,S.SPORT.2.tr,exact-id,56,19
 Bi.Kanal.tr,TR: Bi KANAL ʜᴅ,epgshare-tr3,Bi.Kanal.tr,exact-id,52,17
 TİVİBU.SPOR.tr,TR: TIVIBU SPOR HD,epgshare-tr3,TİVİBU.SPOR.tr,exact-id,80,18
-TİVİBU.SPOR.1.tr,TR: TIVIBU SPOR 1 HD,epgshare-tr3,TİVİBU.SPOR.1.tr,exact-id,61,18
-TİVİBU.SPOR.2.tr,TR: TIVIBU SPOR 2 HD,epgshare-tr3,TİVİBU.SPOR.2.tr,exact-id,23,6
+TİVİBU.SPOR.1.tr,TR: TIVIBU SPOR 1 HD,epgshare-tr3,TİVİBU.SPOR.1.tr,exact-id,61,19
+TİVİBU.SPOR.2.tr,TR: TIVIBU SPOR 2 HD,epgshare-tr3,TİVİBU.SPOR.2.tr,exact-id,23,8
 TİVİBU.SPOR.3.tr,TR: TIVIBU SPOR 3 HD,epgshare-tr3,TİVİBU.SPOR.3.tr,exact-id,22,7
-TİVİBU.SPOR.4.tr,TR: TIVIBU SPOR 4 HD,epgshare-tr3,TİVİBU.SPOR.4.tr,exact-id,22,6
-EUROSPORT.1.HD.tr,TR: EUROSPORT 1 HD,epgshare-tr3,EUROSPORT.1.HD.tr,exact-id,77,19
-EUROSPORT.2.HD.tr,TR: EUROSPORT 2 HD,epgshare-tr3,EUROSPORT.2.HD.tr,exact-id,90,23
+TİVİBU.SPOR.4.tr,TR: TIVIBU SPOR 4 HD,epgshare-tr3,TİVİBU.SPOR.4.tr,exact-id,22,7
+EUROSPORT.1.HD.tr,TR: EUROSPORT 1 HD,epgshare-tr3,EUROSPORT.1.HD.tr,exact-id,77,21
+EUROSPORT.2.HD.tr,TR: EUROSPORT 2 HD,epgshare-tr3,EUROSPORT.2.HD.tr,exact-id,90,22
 TRT.SPOR.HD.tr,TR: TRT SPOR HD,epgshare-tr3,TRT.SPOR.HD.tr,exact-id,67,20
-TRT.SPOR.YILDIZ.tr,TR: TRT SPOR YILDIZ HD,epgshare-tr3,TRT.SPOR.YILDIZ.tr,exact-id,151,33
+TRT.SPOR.YILDIZ.tr,TR: TRT SPOR YILDIZ HD,epgshare-tr3,TRT.SPOR.YILDIZ.tr,exact-id,151,40
 A.SPOR.HD.tr,TR: A SPOR HD,epgshare-tr3,A.SPOR.HD.tr,exact-id,45,15
-FB.TV.tr,TR: FB TV,epgshare-tr3,FB.TV.tr,exact-id,107,25
-TİVİ6.tr,TR: TIVI 6 HD,epgshare-tr3,TİVİ6.tr,exact-id,29,7
+FB.TV.tr,TR: FB TV,epgshare-tr3,FB.TV.tr,exact-id,107,27
+TİVİ6.tr,TR: TIVI 6 HD,epgshare-tr3,TİVİ6.tr,exact-id,29,4
 TV.4.tr,TR: TV4 HD,epgshare-tr3,TV.4.tr,exact-id,86,25
 SİNEMA.TV.2.HD.tr,TR: SiNEMA TV 2 FHD,epgshare-tr3,SİNEMA.TV.2.HD.tr,exact-id,48,13
-SİNEMA.TV.1001.HD.tr,TR: SiNEMA TV 1001 FHD,epgshare-tr3,SİNEMA.TV.1001.HD.tr,exact-id,45,13
-SİNEMA.AİLE.HD.tr,TR: SiNEMA TV AiLE FHD,epgshare-tr3,SİNEMA.AİLE.HD.tr,exact-id,55,14
-SİNEMA.AİLE.2.HD.tr,TR: SiNEMA TV AiLE 2 FHD,epgshare-tr3,SİNEMA.AİLE.2.HD.tr,exact-id,56,14
-SİNEMA.TV.AKSİYON.HD.tr,TR: SiNEMA TV AKSIYON FHD,epgshare-tr3,SİNEMA.TV.AKSİYON.HD.tr,exact-id,50,14
-SİNEMA.AKSİYON.2.HD.tr,TR: SiNEMA TV AKSIYON 2 FHD,epgshare-tr3,SİNEMA.AKSİYON.2.HD.tr,exact-id,50,14
-SİNEMA.KOMEDİ.HD.tr,TR: SiNEMA TV KOMEDi FHD,epgshare-tr3,SİNEMA.KOMEDİ.HD.tr,exact-id,51,13
-SİNEMA.1002.HD.tr,TR: SiNEMA TV 1002 FHD,epgshare-tr3,SİNEMA.1002.HD.tr,exact-id,45,13
+SİNEMA.TV.1001.HD.tr,TR: SiNEMA TV 1001 FHD,epgshare-tr3,SİNEMA.TV.1001.HD.tr,exact-id,45,12
+SİNEMA.AİLE.HD.tr,TR: SiNEMA TV AiLE FHD,epgshare-tr3,SİNEMA.AİLE.HD.tr,exact-id,55,15
+SİNEMA.AİLE.2.HD.tr,TR: SiNEMA TV AiLE 2 FHD,epgshare-tr3,SİNEMA.AİLE.2.HD.tr,exact-id,56,15
+SİNEMA.TV.AKSİYON.HD.tr,TR: SiNEMA TV AKSIYON FHD,epgshare-tr3,SİNEMA.TV.AKSİYON.HD.tr,exact-id,50,15
+SİNEMA.AKSİYON.2.HD.tr,TR: SiNEMA TV AKSIYON 2 FHD,epgshare-tr3,SİNEMA.AKSİYON.2.HD.tr,exact-id,50,15
+SİNEMA.KOMEDİ.HD.tr,TR: SiNEMA TV KOMEDi FHD,epgshare-tr3,SİNEMA.KOMEDİ.HD.tr,exact-id,51,14
+SİNEMA.1002.HD.tr,TR: SiNEMA TV 1002 FHD,epgshare-tr3,SİNEMA.1002.HD.tr,exact-id,45,12
 EPIC.DRAMA.tr,TR: EPIC DRAMA HD,epgshare-tr3,EPIC.DRAMA.tr,matched-without-programmes,0,0
-FX.HD.tr,TR: FX HD,epgshare-tr3,FX.tr,exact-name,140,37
+FX.HD.tr,TR: FX HD,epgshare-tr3,FX.tr,exact-name,140,41
 TEVE2.HD.tr,TR: TEVE 2 HD,epgshare-tr3,TEVE2.HD.tr,exact-id,42,15
 TRT.HABER.HD.tr,TR: TRT HABER HD,epgshare-tr3,TRT.HABER.HD.tr,exact-id,85,22
 HABERTÜRK.HD.tr,TR: HABER TURK HD,epgshare-tr3,HABERTÜRK.HD.tr,exact-id,60,21
 CNN.TÜRK.HD.tr,TR: CNN TURK HD,epgshare-tr3,CNN.TÜRK.HD.tr,exact-id,158,49
 A.HABER.HD.tr,TR: A HABER HD,epgshare-tr3,A.HABER.HD.tr,exact-id,59,19
 TRT.World.HD.tr,TR: TRT WORLD HD,epgshare-tr3,TRT.World.HD.tr,exact-id,191,50
-ÜLKE.TV.HD.tr,TR: ULKE TV HD,epgshare-tr3,ÜLKE.TV.HD.tr,exact-id,73,22
-NTV.HD.tr,TR: NTV HD,epgshare-tr3,NTV.HD.tr,exact-id,284,69
+ÜLKE.TV.HD.tr,TR: ULKE TV HD,epgshare-tr3,ÜLKE.TV.HD.tr,exact-id,73,23
+NTV.HD.tr,TR: NTV HD,epgshare-tr3,NTV.HD.tr,exact-id,284,71
 A2.HD.tr,TR: A2 FHD,epgshare-tr3,A2.HD.tr,exact-id,35,12
 24.HD.tr,TR: 24 TV HD,epgshare-tr3,24.HD.tr,exact-id,89,27
-360.HD.tr,TR: 360 HD,epgshare-tr3,360.HD.tr,exact-id,58,19
+360.HD.tr,TR: 360 HD,epgshare-tr3,360.HD.tr,exact-id,58,21
 HABER.GLOBAL.HD.tr,TR: HABER GLOBAL HD,epgshare-tr3,HABER.GLOBAL.HD.tr,exact-id,48,13
 TGRT.HABER.HD.tr,TR: TGRT HABER HD,epgshare-tr3,TGRT.HABER.HD.tr,exact-id,129,38
 TELE1.tr,TR: TELE 1 HD,epgshare-tr3,TELE1.tr,exact-id,28,8
-BLOOMBERG.HT.HD.tr,TR: Bloomberg HT HD,epgshare-tr3,BLOOMBERG.HT.HD.tr,exact-id,103,29
+BLOOMBERG.HT.HD.tr,TR: Bloomberg HT HD,epgshare-tr3,BLOOMBERG.HT.HD.tr,exact-id,103,28
 FLASH.HABER.tr,TR: FLASH TV FHD,epgshare-tr3,FLASH.HABER.tr,exact-id,400,101
 TVNET.HD.tr,TR: TVNET HD,epgshare-tr3,TVNET.HD.tr,exact-id,157,42
 BEYAZ.TV.HD.tr,TR: BEYAZ TV HD,epgshare-tr3,BEYAZ.TV.HD.tr,exact-id,57,17
@@ -317,49 +317,49 @@ TV100.tr,TR: TV 100 HD,epgshare-tr3,TV100.tr,exact-id,44,18
 ULUSAL.KANAL.tr,TR: Ulusal Kanal HD,epgshare-tr3,ULUSAL.KANAL.tr,exact-id,50,15
 NATIONAL.GEOGRAPHIC.HD.tr,TR: NAT GEO HD,epgshare-tr3,NATIONAL.GEOGRAPHIC.HD.tr,exact-id,112,29
 NATIONAL.GEOGRAPHIC.WILD.HD.tr,TR: NAT GEO WILD HD,epgshare-tr3,NATIONAL.GEOGRAPHIC.WILD.HD.tr,exact-id,117,30
-DISCOVERY.CHANNEL.HD.tr,TR: DISCOVERY CHANNEL HD,epgshare-tr3,DISCOVERY.CHANNEL.HD.tr,exact-id,150,37
-TRT.BELGESEL.HD.tr,TR: TRT BELGESEL FHD,epgshare-tr3,TRT.BELGESEL.HD.tr,exact-id,103,33
+DISCOVERY.CHANNEL.HD.tr,TR: DISCOVERY CHANNEL HD,epgshare-tr3,DISCOVERY.CHANNEL.HD.tr,exact-id,150,36
+TRT.BELGESEL.HD.tr,TR: TRT BELGESEL FHD,epgshare-tr3,TRT.BELGESEL.HD.tr,exact-id,103,32
 KABLO.INFO.tr,TR: IDX DISCOVERY HD,epgshare-tr3,,missing,0,0
 LOVE.NATURE.HD.tr,TR: LOVE NATURE HD,epgshare-tr3,LOVE.NATURE.HD.tr,exact-id,108,28
-TLC.tr,TR: TLC HD,epgshare-tr3,TLC.tr,exact-id,118,33
-DMAX.HD.tr,TR: DMAX HD,epgshare-tr3,DMAX.HD.tr,exact-id,125,30
+TLC.tr,TR: TLC HD,epgshare-tr3,TLC.tr,exact-id,118,32
+DMAX.HD.tr,TR: DMAX HD,epgshare-tr3,DMAX.HD.tr,exact-id,125,32
 BBC.EARTH.tr,TR: BBC EARTH HD,epgshare-tr3,BBC.EARTH.tr,exact-id,93,24
 TRT Belgesel HD (390),TR: TGRT BELGESEL HD,epgshare-tr3,,missing,0,0
 TARIM.TV.tr,TR: TARIM TV HD,epgshare-tr3,TARIM.TV.tr,exact-id,24,7
-TARIH.TV.tr,TR: TARIH TV HD,epgshare-tr3,TARIH.TV.tr,exact-id,116,31
-TRT.TÜRK.tr,TR: TRT TURK,epgshare-tr3,TRT.TÜRK.tr,exact-id,116,42
-DİYANET.TV.tr,TR: TRT DIYANET,epgshare-tr3,DİYANET.TV.tr,exact-id,123,43
+TARIH.TV.tr,TR: TARIH TV HD,epgshare-tr3,TARIH.TV.tr,exact-id,116,30
+TRT.TÜRK.tr,TR: TRT TURK,epgshare-tr3,TRT.TÜRK.tr,exact-id,116,40
+DİYANET.TV.tr,TR: TRT DIYANET,epgshare-tr3,DİYANET.TV.tr,exact-id,123,44
 TRT.ÇOCUK.HD.tr,TR: TRT COCUK,epgshare-tr3,TRT.ÇOCUK.HD.tr,exact-id,213,66
-CARTOON.NETWORK.tr,TR: Sevimli Dostlar HD,epgshare-tr3,CARTOON.NETWORK.tr,exact-id,447,113
-DISNEY.JUNIOR.tr,TR: Disney Junior,epgshare-tr3,DISNEY.JUNIOR.tr,exact-id,392,92
+CARTOON.NETWORK.tr,TR: Sevimli Dostlar HD,epgshare-tr3,CARTOON.NETWORK.tr,exact-id,447,114
+DISNEY.JUNIOR.tr,TR: Disney Junior,epgshare-tr3,DISNEY.JUNIOR.tr,exact-id,392,91
 MİNİKA.ÇOCUK.tr,TR: MINIKA COCUK,epgshare-tr3,MİNİKA.ÇOCUK.tr,exact-id,488,123
 Nick.JR.tr,TR: NICK JR,epgshare-tr3,Nick.JR.tr,exact-id,311,79
 NICKTOONS.tr,TR: NickToons HD,epgshare-tr3,NICKTOONS.tr,exact-id,280,71
-BABYTV.tr,TR: BABY TV,epgshare-tr3,BABYTV.tr,exact-id,1461,363
+BABYTV.tr,TR: BABY TV,epgshare-tr3,BABYTV.tr,exact-id,1461,367
 CARTOONITO.tr,TR: Cartoonito HD,epgshare-tr3,CARTOONITO.tr,exact-id,504,127
-TRT.2.HD.tr,TR: TRT 2 HD,epgshare-tr3,TRT.2.HD.tr,exact-id,130,29
+TRT.2.HD.tr,TR: TRT 2 HD,epgshare-tr3,TRT.2.HD.tr,exact-id,130,30
 AKİT.TV.HD.tr,TR: AKIT TV HD,epgshare-tr3,AKİT.TV.HD.tr,exact-id,53,14
 BENGÜTÜRK.tr,TR: BENGUTURK TV HD,epgshare-tr3,BENGÜTÜRK.tr,exact-id,53,15
 ÇİFTÇİ.TV.tr,TR: Ciftci TV HD,epgshare-tr3,ÇİFTÇİ.TV.tr,exact-id,96,25
 TRT.3.tr,TR: TRT 3 SPOR,epgshare-tr3,TRT.3.tr,exact-id,67,20
 MİNİKA.GO.tr,TR: Minika GO,epgshare-tr3,MİNİKA.GO.tr,exact-id,462,116
-EKOTÜRK.HD.tr,TR: EKOTURK FHD,epgshare-tr3,EKOTÜRK.HD.tr,exact-id,126,42
-VAV.TV.tr,TR: VAV TV HD,epgshare-tr3,VAV.TV.tr,exact-id,71,24
+EKOTÜRK.HD.tr,TR: EKOTURK FHD,epgshare-tr3,EKOTÜRK.HD.tr,exact-id,126,39
+VAV.TV.tr,TR: VAV TV HD,epgshare-tr3,VAV.TV.tr,exact-id,71,23
 MELTEM.TV.tr,TR: MELTEM TV,epgshare-tr3,MELTEM.TV.tr,exact-id,74,20
 TV5.tr,TR: TV5 HD,epgshare-tr3,TV5.tr,exact-id,462,116
 SPORTS.TV.HD.tr,TR: SPORTS TV,epgshare-tr3,SPORTS.TV.HD.tr,exact-id,44,12
 NICKELODEON.tr,TR: Nickelodeon TR,epgshare-tr3,NICKELODEON.tr,exact-id,257,65
 DA.VINCI.HD.tr,TR: Da Vinci HD,epgshare-tr3,DA.VINCI.HD.tr,exact-id,423,103
-W-SPORT.tr,TR: W-SPORT ʜᴅ 1080,epgshare-tr3,W-Sport.tr,exact-name,51,18
+W-SPORT.tr,TR: W-SPORT ʜᴅ 1080,epgshare-tr3,W-Sport.tr,exact-name,51,20
 EKOL.TV.tr,TR: Ekol TV HD,epgshare-tr3,EKOL.TV.tr,exact-id,20,6
-CNBC-E.tr,TR: CNBC-e HD,epgshare-tr3,CNBC-E.tr,exact-id,131,33
-A.PARA.HD.tr,TR: A PARA HD,epgshare-tr3,A.PARA.HD.tr,exact-id,83,27
+CNBC-E.tr,TR: CNBC-e HD,epgshare-tr3,CNBC-E.tr,exact-id,131,34
+A.PARA.HD.tr,TR: A PARA HD,epgshare-tr3,A.PARA.HD.tr,exact-id,83,25
 VIASAT.HISTORY.HD.tr,TR: VIASAT HISTORY,epgshare-tr3,VIASAT.HISTORY.HD.tr,exact-id,112,29
 HT.SPOR.tr,TR: HT SPOR 4K,epgshare-tr3,HT.SPOR.tr,exact-id,96,25
-TYT.TÜRK.tr,TR: TYT TURK,epgshare-tr3,TYT.TÜRK.tr,exact-id,45,9
-TRT.DIYANET.COCUK.tr,TR: Diyanet Cocuk HD,epgshare-tr3,TRT.DIYANET.COCUK.tr,exact-id,327,82
+TYT.TÜRK.tr,TR: TYT TURK,epgshare-tr3,TYT.TÜRK.tr,exact-id,45,3
+TRT.DIYANET.COCUK.tr,TR: Diyanet Cocuk HD,epgshare-tr3,TRT.DIYANET.COCUK.tr,exact-id,327,83
 Ekol.Sports.tr,TR: EKOL SPORT ʜᴅ 1080,epgshare-tr3,Ekol.Sports.tr,matched-without-programmes,0,0
-HABİTAT.TV.tr,TR: Habitat TV,epgshare-tr3,HABİTAT.TV.tr,exact-id,263,70
+HABİTAT.TV.tr,TR: Habitat TV,epgshare-tr3,HABİTAT.TV.tr,exact-id,263,68
 BEIN.MOVIES.STARS.tr,TR: beIN MOVIES STARS HD,epgshare-tr3,,missing,0,0
 BEIN.MOVIES.PREMIERE.1.tr,TR: beIN MOVIES PREMIERE 1 HD,epgshare-tr3,,missing,0,0
 BEIN.MOVIES.TURK.tr,TR: beIN MOVIES TURK HD,epgshare-tr3,,missing,0,0
@@ -373,4 +373,4 @@ BEIN.BOXOFFICE.3.tr,TR: beIN BOXOFFICE 3 HD,epgshare-tr3,,missing,0,0
 BEIN.GURME.tr,TR: beIN GURME HD,epgshare-tr3,,missing,0,0
 BEIN.IZ.tr,TR: beIN IZ TV HD,epgshare-tr3,,missing,0,0
 DOCU.SCREEN.tr,TR: DOCU SCREEN HD,epgshare-tr3,,missing,0,0
-GZT.TV.tr,TR: GZT TV,epgshare-tr3,GZT.TV.tr,exact-id,101,21
+GZT.TV.tr,TR: GZT TV,epgshare-tr3,GZT.TV.tr,exact-id,101,11
